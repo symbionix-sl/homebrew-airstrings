@@ -1,26 +1,26 @@
 class Airstrings < Formula
   desc "CLI for the AirStrings remote string management platform"
   homepage "https://airstrings.com"
-  version "0.23.0"
+  version "0.24.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.23.0/airstrings-v0.23.0-darwin-arm64.tar.gz"
-      sha256 "e578293f6a39463110019a4b6dbb10a39aedabb471a556634822b3b359586541"
+      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.24.0/airstrings-v0.24.0-darwin-arm64.tar.gz"
+      sha256 "73f93e9a90903f5782c9cae45fc5674533e67a001395600c70777da01bade731"
     else
-      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.23.0/airstrings-v0.23.0-darwin-amd64.tar.gz"
-      sha256 "55dd0608f642e31e00fdde74c03c8303a9d466db48e62090b83a444a39d378f1"
+      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.24.0/airstrings-v0.24.0-darwin-amd64.tar.gz"
+      sha256 "105a90d1c7ee01e0d44a1346135be44b6bcb9c0b58e0ceeb0684bbe1d6ccdb1c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.23.0/airstrings-v0.23.0-linux-arm64.tar.gz"
-      sha256 "2f2d567e0554aa592222dafc4ba88ca0bbcdf9d1caac3f9f4ca588aeb513c7a4"
+      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.24.0/airstrings-v0.24.0-linux-arm64.tar.gz"
+      sha256 "a6ecd64a1c6162f44a1766393f044a8154f1f3a31a44764f3e0e649cc02792c0"
     else
-      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.23.0/airstrings-v0.23.0-linux-amd64.tar.gz"
-      sha256 "cd8265913a257d4a4292cefadd1f005943560039ff737a998e6ffda16c622b97"
+      url "https://github.com/symbionix-sl/homebrew-airstrings/releases/download/v0.24.0/airstrings-v0.24.0-linux-amd64.tar.gz"
+      sha256 "02fad5f4135e1194ac3e65f7efe082d6b1e4d73a3bee26b826b350e7590f6a50"
     end
   end
 
